@@ -111,8 +111,9 @@ The UI is available in Thai and English (switch at the top right).
 ### 4. **Google Colab**
 
 Open [`YingMusic_SVC_Colab.ipynb`](YingMusic_SVC_Colab.ipynb) in Colab (T4 GPU):
-run **1️⃣ Install**, then **2️⃣ Open the web UI** (rendered inside the notebook), or use the **form mode** cell
-to convert without a web UI. Both accept YouTube links.
+press ▶ on the single **Start** cell; it installs everything on the first run and opens the web UI inside
+the notebook. Click **Run anyway** if Colab warns that the notebook was not authored by Google; no restart is needed.
+The optional **form mode** cell converts without a web UI. Both accept YouTube links.
 
 ---
 

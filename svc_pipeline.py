@@ -42,7 +42,7 @@ def ensure_checkpoints(token: Optional[str] = None, log: Log = print) -> None:
     """Download every checkpoint the pipeline needs (skips files that already exist)."""
     from huggingface_hub import hf_hub_download, snapshot_download
 
-    token = token or None
+    token = token or False  # public repos: never ask the Colab secrets vault (avoids its "Grant access" popup)
     os.makedirs(os.path.dirname(SEP_CKPT), exist_ok=True)
     if not os.path.isfile(SVC_CKPT):
         log("⬇️ YingMusic-SVC-full.pt")
